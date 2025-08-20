@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/651848370164659610/aa96ebfd25384ef3a7f5e560a238420b/artifacts
+deleted_time: 1755653204102
+end_time: 1755653177073
+entry_point_name: ''
+experiment_id: '651848370164659610'
+lifecycle_stage: deleted
+run_id: aa96ebfd25384ef3a7f5e560a238420b
+run_name: bouncy-sow-648
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755653176899
+status: 4
+tags: []
+user_id: FellipeGuedes

@@ -1,0 +1,33 @@
+artifact_path: mlflow-artifacts:/651848370164659610/models/m-115cefa2e3a940afa80d12566c669474/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.1
+is_signature_from_type_hint: false
+mlflow_version: 3.3.0
+model_id: m-115cefa2e3a940afa80d12566c669474
+model_size_bytes: 7847145
+model_uuid: m-115cefa2e3a940afa80d12566c669474
+prompts: null
+run_id: 25c40170c17a470c83a51d0c12d435b9
+signature:
+  inputs: '[{"type": "long", "name": "idade", "required": true}, {"type": "string",
+    "name": "genero", "required": true}, {"type": "string", "name": "pcd", "required":
+    true}, {"type": "string", "name": "ufOndeMora", "required": true}, {"type": "string",
+    "name": "cargoAtual", "required": false}, {"type": "string", "name": "nivel",
+    "required": false}, {"type": "string", "name": "tempoDeExperienciaEmDados", "required":
+    true}, {"type": "string", "name": "tempoDeExperienciaEmTi", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "object", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2025-08-20 01:29:01.863747'

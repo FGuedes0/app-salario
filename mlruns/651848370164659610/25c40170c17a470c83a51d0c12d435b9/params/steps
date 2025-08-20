@@ -1,0 +1,4 @@
+[('imputador', CategoricalImputer(fill_value='Não informado',
+                   variables=['ufOndeMora', 'cargoAtual', 'nivel'])), ('encoder', OneHotEncoder(variables=['genero', 'pcd', 'ufOndeMora', 'cargoAtual', 'nivel',
+                         'tempoDeExperienciaEmDados',
+                         'tempoDeExperienciaEmTi'])), ('algoritmo', GradientBoostingClassifier(learning_rate=0.6, n_estimators=500))]

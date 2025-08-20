@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/651848370164659610/5431683fb1fc49cabacb479859dd5dd2/artifacts
+deleted_time: 1755653204102
+end_time: 1755653184933
+entry_point_name: ''
+experiment_id: '651848370164659610'
+lifecycle_stage: deleted
+run_id: 5431683fb1fc49cabacb479859dd5dd2
+run_name: clean-hen-742
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755653184695
+status: 4
+tags: []
+user_id: FellipeGuedes

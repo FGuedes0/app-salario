@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/651848370164659610/25c40170c17a470c83a51d0c12d435b9/artifacts
+end_time: 1755653353867
+entry_point_name: ''
+experiment_id: '651848370164659610'
+lifecycle_stage: active
+run_id: 25c40170c17a470c83a51d0c12d435b9
+run_name: righteous-moose-69
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755653316652
+status: 3
+tags: []
+user_id: FellipeGuedes
